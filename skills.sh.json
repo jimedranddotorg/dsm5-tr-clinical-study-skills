@@ -1,0 +1,314 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Core Assistants & Cross-Cutting Frameworks",
+      "description": "Foundational study, clinical workflow, survivor companion, Section I-III architecture, cultural formulation, and safety/forensic skills.",
+      "skills": [
+        "dsm5tr-study-assistant",
+        "dsm5tr-clinician-assistant",
+        "dsm5tr-survivor-companion",
+        "dsm5tr-section1-basics",
+        "dsm5tr-cultural-assessment",
+        "dsm5tr-cultural-concepts-distress",
+        "dsm5tr-cross-cutting-measures",
+        "dsm5tr-whodas-functioning",
+        "dsm5tr-safety-suicide-forensic",
+        "dsm5tr-dsm5-to-tr-updates"
+      ]
+    },
+    {
+      "title": "Neurodevelopmental Disorders",
+      "description": "Early-onset developmental conditions: IDD, communication, autism spectrum, ADHD, learning, and motor/tic disorders.",
+      "skills": [
+        "dsm5tr-neurodevelopmental",
+        "dsm5tr-intellectual-developmental-disorder",
+        "dsm5tr-global-developmental-delay",
+        "dsm5tr-language-disorder",
+        "dsm5tr-speech-sound-disorder",
+        "dsm5tr-stuttering-fluency-disorder",
+        "dsm5tr-social-pragmatic-communication",
+        "dsm5tr-autism-spectrum-disorder",
+        "dsm5tr-adhd",
+        "dsm5tr-specific-learning-disorder",
+        "dsm5tr-developmental-coordination-disorder",
+        "dsm5tr-stereotypic-movement-disorder",
+        "dsm5tr-tourette-disorder",
+        "dsm5tr-persistent-tic-disorder",
+        "dsm5tr-provisional-tic-disorder",
+        "dsm5tr-neurodevelopmental-differential"
+      ]
+    },
+    {
+      "title": "Schizophrenia Spectrum & Psychotic Disorders",
+      "description": "Psychotic spectrum conditions, catatonia, medical/substance rule-outs, and Section III attenuated psychosis.",
+      "skills": [
+        "dsm5tr-psychosis-spectrum",
+        "dsm5tr-schizotypal-personality",
+        "dsm5tr-delusional-disorder",
+        "dsm5tr-brief-psychotic-disorder",
+        "dsm5tr-schizophreniform-disorder",
+        "dsm5tr-schizophrenia",
+        "dsm5tr-schizoaffective-disorder",
+        "dsm5tr-catatonia-specifier-disorder",
+        "dsm5tr-substance-induced-psychosis",
+        "dsm5tr-medical-induced-psychosis",
+        "dsm5tr-attenuated-psychosis-syndrome"
+      ]
+    },
+    {
+      "title": "Bipolar & Related Disorders",
+      "description": "Bipolar I, Bipolar II, cyclothymia, specifiers, medical/substance rule-outs, and Section III short-duration hypomania.",
+      "skills": [
+        "dsm5tr-bipolar-spectrum",
+        "dsm5tr-bipolar-i-disorder",
+        "dsm5tr-bipolar-ii-disorder",
+        "dsm5tr-cyclothymic-disorder",
+        "dsm5tr-substance-induced-bipolar",
+        "dsm5tr-medical-induced-bipolar",
+        "dsm5tr-bipolar-specifiers",
+        "dsm5tr-short-duration-hypomania"
+      ]
+    },
+    {
+      "title": "Depressive Disorders",
+      "description": "MDD, persistent depressive disorder, DMDD, PMDD, Unspecified Mood Disorder (DSM-5-TR), and differential diagnosis.",
+      "skills": [
+        "dsm5tr-depressive-disorders",
+        "dsm5tr-disruptive-mood-dysregulation",
+        "dsm5tr-major-depressive-disorder",
+        "dsm5tr-persistent-depressive-disorder",
+        "dsm5tr-premenstrual-dysphoric-disorder",
+        "dsm5tr-substance-induced-depression",
+        "dsm5tr-medical-induced-depression",
+        "dsm5tr-unspecified-mood-disorder",
+        "dsm5tr-depressive-specifiers",
+        "dsm5tr-depression-vs-grief-bipolar"
+      ]
+    },
+    {
+      "title": "Anxiety Disorders",
+      "description": "Separation anxiety, selective mutism, phobias, social anxiety, panic disorder, agoraphobia, GAD, and rule-outs.",
+      "skills": [
+        "dsm5tr-anxiety-disorders",
+        "dsm5tr-separation-anxiety-disorder",
+        "dsm5tr-selective-mutism",
+        "dsm5tr-specific-phobia",
+        "dsm5tr-social-anxiety-disorder",
+        "dsm5tr-panic-disorder",
+        "dsm5tr-panic-attack-specifier",
+        "dsm5tr-agoraphobia",
+        "dsm5tr-generalized-anxiety-disorder",
+        "dsm5tr-substance-induced-anxiety",
+        "dsm5tr-medical-induced-anxiety"
+      ]
+    },
+    {
+      "title": "Obsessive-Compulsive & Related Disorders",
+      "description": "OCD, body dysmorphic, hoarding, trichotillomania, excoriation, and insight specifiers.",
+      "skills": [
+        "dsm5tr-ocd-and-related",
+        "dsm5tr-obsessive-compulsive-disorder",
+        "dsm5tr-body-dysmorphic-disorder",
+        "dsm5tr-hoarding-disorder",
+        "dsm5tr-trichotillomania",
+        "dsm5tr-excoriation-disorder",
+        "dsm5tr-substance-induced-ocd",
+        "dsm5tr-medical-induced-ocd",
+        "dsm5tr-ocd-insight-specifiers"
+      ]
+    },
+    {
+      "title": "Trauma- and Stressor-Related Disorders",
+      "description": "PTSD (adult & preschool), acute stress, adjustment, Prolonged Grief Disorder (DSM-5-TR), and stabilization.",
+      "skills": [
+        "dsm5tr-trauma-stressor-grief",
+        "dsm5tr-reactive-attachment-disorder",
+        "dsm5tr-disinhibited-social-engagement",
+        "dsm5tr-ptsd-adults-adolescents",
+        "dsm5tr-ptsd-preschool-children",
+        "dsm5tr-acute-stress-disorder",
+        "dsm5tr-adjustment-disorders",
+        "dsm5tr-prolonged-grief-disorder",
+        "dsm5tr-trauma-informed-stabilization"
+      ]
+    },
+    {
+      "title": "Dissociative Disorders",
+      "description": "DID, dissociative amnesia, depersonalization/derealization, and cultural trance differentiation.",
+      "skills": [
+        "dsm5tr-dissociative-somatic",
+        "dsm5tr-dissociative-identity-disorder",
+        "dsm5tr-dissociative-amnesia",
+        "dsm5tr-depersonalization-derealization",
+        "dsm5tr-dissociative-trance-cultural"
+      ]
+    },
+    {
+      "title": "Somatic Symptom & Related Disorders",
+      "description": "Somatic symptom, illness anxiety, functional neurological symptom, psychological factors, and factitious disorder.",
+      "skills": [
+        "dsm5tr-somatic-symptom-disorder",
+        "dsm5tr-illness-anxiety-disorder",
+        "dsm5tr-functional-neurological-symptom",
+        "dsm5tr-psychological-factors-medical",
+        "dsm5tr-factitious-disorder",
+        "dsm5tr-somatic-medical-collaboration"
+      ]
+    },
+    {
+      "title": "Feeding, Eating & Elimination Disorders",
+      "description": "Pica, rumination, ARFID, anorexia, bulimia, binge-eating, OSFED, enuresis, and encopresis.",
+      "skills": [
+        "dsm5tr-eating-elimination",
+        "dsm5tr-pica",
+        "dsm5tr-rumination-disorder",
+        "dsm5tr-arfid",
+        "dsm5tr-anorexia-nervosa",
+        "dsm5tr-bulimia-nervosa",
+        "dsm5tr-binge-eating-disorder",
+        "dsm5tr-osfed-atypical-eating",
+        "dsm5tr-enuresis",
+        "dsm5tr-encopresis"
+      ]
+    },
+    {
+      "title": "Sleep-Wake Disorders",
+      "description": "Insomnia, hypersomnolence, narcolepsy, sleep apnea, circadian rhythm, parasomnias, and restless legs.",
+      "skills": [
+        "dsm5tr-sleep-wake-disorders",
+        "dsm5tr-insomnia-disorder",
+        "dsm5tr-hypersomnolence-disorder",
+        "dsm5tr-narcolepsy",
+        "dsm5tr-obstructive-sleep-apnea",
+        "dsm5tr-central-sleep-apnea",
+        "dsm5tr-sleep-related-hypoventilation",
+        "dsm5tr-circadian-rhythm-sleep-wake",
+        "dsm5tr-nrem-sleep-arousal",
+        "dsm5tr-nightmare-disorder",
+        "dsm5tr-rem-sleep-behavior-disorder",
+        "dsm5tr-restless-legs-syndrome",
+        "dsm5tr-substance-induced-sleep"
+      ]
+    },
+    {
+      "title": "Sexual Dysfunctions, Gender Dysphoria & Paraphilic Disorders",
+      "description": "Sexual dysfunctions, affirmative DSM-5-TR gender dysphoria, and clinical boundaries of paraphilic disorders.",
+      "skills": [
+        "dsm5tr-gender-sexual-paraphilic",
+        "dsm5tr-delayed-ejaculation",
+        "dsm5tr-erectile-disorder",
+        "dsm5tr-female-orgasmic-disorder",
+        "dsm5tr-female-sexual-interest-arousal",
+        "dsm5tr-genito-pelvic-pain-penetration",
+        "dsm5tr-male-hypoactive-sexual-desire",
+        "dsm5tr-premature-ejaculation",
+        "dsm5tr-substance-induced-sexual-dysfunction",
+        "dsm5tr-gender-dysphoria-children",
+        "dsm5tr-gender-dysphoria-adolescents-adults",
+        "dsm5tr-voyeuristic-disorder",
+        "dsm5tr-exhibitionistic-disorder",
+        "dsm5tr-frotteuristic-disorder",
+        "dsm5tr-sexual-masochism-disorder",
+        "dsm5tr-sexual-sadism-disorder",
+        "dsm5tr-pedophilic-disorder",
+        "dsm5tr-fetishistic-transvestic-disorders"
+      ]
+    },
+    {
+      "title": "Disruptive, Impulse-Control, and Conduct Disorders",
+      "description": "ODD, intermittent explosive disorder, conduct disorder, pyromania, kleptomania, and bias mitigation.",
+      "skills": [
+        "dsm5tr-disruptive-impulse-conduct",
+        "dsm5tr-oppositional-defiant-disorder",
+        "dsm5tr-intermittent-explosive-disorder",
+        "dsm5tr-conduct-disorder",
+        "dsm5tr-pyromania",
+        "dsm5tr-kleptomania",
+        "dsm5tr-antisocial-conduct-trajectory"
+      ]
+    },
+    {
+      "title": "Substance-Related & Addictive Disorders",
+      "description": "10 substance classes, intoxication/withdrawal emergencies, gambling disorder, and Section III internet gaming.",
+      "skills": [
+        "dsm5tr-substance-addictive",
+        "dsm5tr-alcohol-use-disorder",
+        "dsm5tr-alcohol-intoxication-withdrawal",
+        "dsm5tr-caffeine-intoxication-withdrawal",
+        "dsm5tr-cannabis-related-disorders",
+        "dsm5tr-phencyclidine-hallucinogen-disorders",
+        "dsm5tr-hallucinogen-persisting-perception",
+        "dsm5tr-inhalant-related-disorders",
+        "dsm5tr-opioid-use-disorder",
+        "dsm5tr-opioid-intoxication-withdrawal",
+        "dsm5tr-sedative-hypnotic-anxiolytic-disorders",
+        "dsm5tr-stimulant-related-disorders",
+        "dsm5tr-tobacco-use-disorder",
+        "dsm5tr-gambling-disorder",
+        "dsm5tr-internet-gaming-disorder"
+      ]
+    },
+    {
+      "title": "Neurocognitive Disorders",
+      "description": "Delirium, mild vs major NCD, etiological subtypes, reversible medical workup, and Section III PAE.",
+      "skills": [
+        "dsm5tr-neurocognitive-disorders",
+        "dsm5tr-delirium",
+        "dsm5tr-mild-vs-major-ncd",
+        "dsm5tr-ncd-alzheimers-disease",
+        "dsm5tr-ncd-frontotemporal",
+        "dsm5tr-ncd-lewy-bodies",
+        "dsm5tr-ncd-vascular",
+        "dsm5tr-ncd-traumatic-brain-injury",
+        "dsm5tr-ncd-substance-medication",
+        "dsm5tr-ncd-hiv-infection",
+        "dsm5tr-ncd-prion-disease",
+        "dsm5tr-ncd-parkinsons-huntingtons",
+        "dsm5tr-ncd-reversible-workup",
+        "dsm5tr-ncd-prenatal-alcohol-section3"
+      ]
+    },
+    {
+      "title": "Personality Disorders & AMPD",
+      "description": "Clusters A, B, C, Section III AMPD (Criterion A & B), differential diagnosis, and stigma reduction.",
+      "skills": [
+        "dsm5tr-personality-disorders",
+        "dsm5tr-paranoid-personality",
+        "dsm5tr-schizoid-personality",
+        "dsm5tr-antisocial-personality",
+        "dsm5tr-borderline-personality",
+        "dsm5tr-histrionic-personality",
+        "dsm5tr-narcissistic-personality",
+        "dsm5tr-avoidant-personality",
+        "dsm5tr-dependent-personality",
+        "dsm5tr-obsessive-compulsive-personality",
+        "dsm5tr-ampd-lpfs-criterion-a",
+        "dsm5tr-ampd-trait-domains-criterion-b",
+        "dsm5tr-personality-vs-trauma-mood",
+        "dsm5tr-personality-stigma-reduction"
+      ]
+    },
+    {
+      "title": "Medication Movement Disorders, Clinical Attention & Risk",
+      "description": "EPS/NMS emergencies, Suicidal Behavior & NSSI Z-codes (DSM-5-TR), SDOH/relational contexts, and ICD-10-CM coding.",
+      "skills": [
+        "dsm5tr-neuroleptic-induced-parkinsonism",
+        "dsm5tr-neuroleptic-malignant-syndrome",
+        "dsm5tr-acute-dystonia-akathisia",
+        "dsm5tr-tardive-dyskinesia-syndromes",
+        "dsm5tr-antidepressant-discontinuation",
+        "dsm5tr-suicidal-behavior-zcode",
+        "dsm5tr-nonsuicidal-self-injury",
+        "dsm5tr-relational-family-problems",
+        "dsm5tr-abuse-neglect-maltreatment",
+        "dsm5tr-social-economic-housing-context",
+        "dsm5tr-educational-occupational-problems",
+        "dsm5tr-legal-crime-forensic-context",
+        "dsm5tr-survivor-consultation-prep",
+        "dsm5tr-icd10cm-coding-navigation"
+      ]
+    }
+  ]
+}
